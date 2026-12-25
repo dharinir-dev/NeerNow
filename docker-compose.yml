@@ -1,0 +1,14 @@
+services:
+  db:
+    image: postgis/postgis:16-3.4
+    environment:
+      POSTGRES_USER: neernow
+      POSTGRES_PASSWORD: neernow
+      POSTGRES_DB: neernow
+    ports:
+      - "5432:5432"
+    volumes:
+      - neernow_pgdata:/var/lib/postgresql/data
+
+volumes:
+  neernow_pgdata:
